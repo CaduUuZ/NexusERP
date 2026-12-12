@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse at top left, #143945, #091424 65%);
+  color: #edf5ff;
+  font-family: system-ui, sans-serif;
+}
+main {
+  padding: 2rem;
+}
+span {
+  color: #65ead3;
+  font: bold 0.8rem monospace;
+  letter-spacing: 0.12em;
+}
+h1 {
+  font-size: clamp(2.6rem, 10vw, 7rem);
+  letter-spacing: -0.06em;
+  margin: 0.1em 0;
+}
+p {
+  color: #bfcede;
+}
